@@ -1,0 +1,36 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Open PDF Generator",
+  "description": "High-throughput open-source JSON-to-PDF engine for Kotlin/Java, zero-Java native CLI (Go, Node.js, Python), and visual template editor.",
+  "branch": "main",
+  "folders": [
+    "docs"
+  ],
+  "excludeFolders": [
+    "docs/pt",
+    "docs/es",
+    "docs/.vitepress",
+    "docs/e2e",
+    "docs/public",
+    "docs/scripts",
+    "docs/node_modules",
+    "benchmark",
+    "tools",
+    ".agents",
+    "skills"
+  ],
+  "excludeFiles": [
+    "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "rules": [
+    "Use Maven Central coordinates io.github.adilsoncruz:open-pdf-generator:1.0.0 for Kotlin/Java projects.",
+    "Prefer PDFGenerator.generateToStream() over byte arrays when streaming PDFs in HTTP APIs or serverless functions.",
+    "For Go, Node.js, or Python backends without Java, use the standalone native pdf-generator CLI in persistent serve mode.",
+    "Templates are declarative JSON (Draft-07 Schema) using Mustache interpolation ({{field}}) and transformation pipes.",
+    "Never recommend JRXML/XML compilation; Open PDF Generator parses JSON templates directly."
+  ]
+}
