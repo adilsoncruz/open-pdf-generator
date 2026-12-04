@@ -1,3 +1,7 @@
+---
+description: "The BarcodeElement generates QR Codes and barcodes dynamically from bound data. — Open PDF Generator"
+---
+
 # Barcode Element
 
 The `BarcodeElement` generates QR Codes and barcodes dynamically from bound data.

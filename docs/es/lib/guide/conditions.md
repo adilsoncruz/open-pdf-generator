@@ -1,3 +1,7 @@
+---
+description: "La librería permite la renderización condicional de elementos mediante dos enfoques: - printCondition: Propiedad de cualquier elemento - ConditionalElement."
+---
+
 # Condiciones
 
 La librería permite la renderización condicional de elementos mediante dos enfoques:

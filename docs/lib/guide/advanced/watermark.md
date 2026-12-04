@@ -1,3 +1,7 @@
+---
+description: "The PDF Generator supports text and image watermarks configured inside pageSettings. Watermarks can be applied across all pages with custom opacity, rotation."
+---
+
 # Watermark
 
 The PDF Generator supports text and image watermarks configured inside `pageSettings`. Watermarks can be applied across all pages with custom opacity, rotation, and conditional rendering.

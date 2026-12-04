@@ -1,3 +1,7 @@
+---
+description: "El LineElement dibuja líneas rectas (horizontales, verticales o diagonales) para divisores, subrayados y decoraciones. — Open PDF Generator"
+---
+
 # Elemento Line
 
 El `LineElement` dibuja líneas rectas (horizontales, verticales o diagonales) para divisores, subrayados y decoraciones.

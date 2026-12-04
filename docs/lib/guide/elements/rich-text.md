@@ -1,3 +1,7 @@
+---
+description: "The RichTextElement (\"type\": \"rich_text\" or \"richText\") renders styled inline text with lightweight Markdown formatting support, such as bold (bold) and italic."
+---
+
 # Rich Text Element
 
 The `RichTextElement` (`"type": "rich_text"` or `"richText"`) renders styled inline text with lightweight Markdown formatting support, such as bold (`**bold**`) and italic (`*italic*`) styles within the same block.

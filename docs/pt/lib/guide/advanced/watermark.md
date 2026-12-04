@@ -1,3 +1,7 @@
+---
+description: "O PDF Generator suporta marcas d'água de texto e imagem configuradas dentro de pageSettings. Marcas d'água podem ser aplicadas em todas as páginas com opacidade."
+---
+
 # Marca d'Água
 
 O PDF Generator suporta marcas d'água de texto e imagem configuradas dentro de `pageSettings`. Marcas d'água podem ser aplicadas em todas as páginas com opacidade, rotação e renderização condicional personalizadas.

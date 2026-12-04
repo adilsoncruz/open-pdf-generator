@@ -1,3 +1,7 @@
+---
+description: "Guia de otimização para geração de PDFs de alta performance. — Open PDF Generator"
+---
+
 # Desempenho
 
 Guia de otimização para geração de PDFs de alta performance.

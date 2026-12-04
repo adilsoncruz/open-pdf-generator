@@ -1,3 +1,7 @@
+---
+description: "API fluente para criação de templates programaticamente em Kotlin/Java. — Open PDF Generator"
+---
+
 # TemplateBuilder
 
 API fluente para criação de templates programaticamente em Kotlin/Java.

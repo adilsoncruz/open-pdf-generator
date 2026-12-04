@@ -1,3 +1,7 @@
+---
+description: "El ListElement renderiza listas con viñetas, numeradas o con estilos personalizados, con soporte para vinculación de datos dinámica, ajuste de línea automático."
+---
+
 # Elemento List (Lista)
 
 El `ListElement` renderiza listas con viñetas, numeradas o con estilos personalizados, con soporte para vinculación de datos dinámica, ajuste de línea automático (multilínea), espaciado personalizado y paginación automática entre páginas.

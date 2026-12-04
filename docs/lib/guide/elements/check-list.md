@@ -1,3 +1,7 @@
+---
+description: "Render styled checklists and task items with dynamic JSON data binding and customizable checkbox shapes using CheckListElement in Open PDF Generator."
+---
+
 # Checklist Element
 
 The `CheckListElement` renders interactive-looking checklists and task items with checkboxes (rectangle, bordered, or circular). It can be dynamically bound to JSON objects or key-value maps.

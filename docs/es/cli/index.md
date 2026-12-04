@@ -1,3 +1,7 @@
+---
+description: "Visión general de la CLI de Open PDF Generator — genera PDFs vectoriales desde plantillas JSON mediante binarios nativos sin Java, Docker o JAR para Go, Node.js, Python y scripts."
+---
+
 # CLI de PDF Generator
 
 Interfaz de línea de comandos para generar PDFs a partir de plantillas JSON.

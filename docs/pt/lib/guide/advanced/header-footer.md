@@ -1,3 +1,7 @@
+---
+description: "Cabeçalhos e rodapés fixos são elementos que se repetem em todas as páginas do documento, ideais para logotipos, títulos, numeração de páginas e informações."
+---
+
 # Cabeçalho e Rodapé Fixos
 
 Cabeçalhos e rodapés fixos são elementos que se repetem em todas as páginas do documento, ideais para logotipos, títulos, numeração de páginas e informações legais.

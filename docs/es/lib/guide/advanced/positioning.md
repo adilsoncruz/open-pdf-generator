@@ -1,3 +1,7 @@
+---
+description: "Por defecto, todos los elementos usan posicionamiento absoluto con coordenadas X e Y fijas. A partir de la versión 1.1, puedes usar el posicionamiento relativo."
+---
+
 # Posicionamiento de Elementos
 
 Por defecto, todos los elementos usan posicionamiento absoluto con coordenadas X e Y fijas. A partir de la versión 1.1, puedes usar el **posicionamiento relativo** para crear layouts dinámicos.

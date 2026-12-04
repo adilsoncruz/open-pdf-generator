@@ -1,3 +1,7 @@
+---
+description: "A configuração summaryPage permite gerar uma página de encerramento ou resumo dedicada, anexada ao final do documento. — Open PDF Generator"
+---
+
 # Página de Resumo
 
 A configuração `summaryPage` permite gerar uma página de encerramento ou resumo dedicada, anexada ao final do documento.

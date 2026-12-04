@@ -1,3 +1,7 @@
+---
+description: "El ContainerElement actúa como una caja contenedora y contexto de layout relativo para varios elementos hijos. Permite anidar elementos, aplicar estilos de fondo."
+---
+
 # Elemento Container
 
 El `ContainerElement` actúa como una caja contenedora y contexto de layout relativo para varios elementos hijos. Permite anidar elementos, aplicar estilos de fondo y bordes, y estructurar layouts dinámicos de documentos.

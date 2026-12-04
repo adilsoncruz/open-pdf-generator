@@ -1,3 +1,7 @@
+---
+description: "Open PDF Generator provides built-in JSON Schema validation to guarantee that data passed to your templates satisfies structural contracts before any rendering."
+---
+
 # Schema Validation
 
 Open PDF Generator provides built-in **JSON Schema validation** to guarantee that data passed to your templates satisfies structural contracts before any rendering occurs.

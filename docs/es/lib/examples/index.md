@@ -1,3 +1,7 @@
+---
+description: "Explora plantillas JSON listas para producción (facturas, recibos, informes) incluidas en Open PDF Generator y pruébalas en vivo en el Editor Web."
+---
+
 # Ejemplos y Plantillas Listas
 
 Explore plantillas prácticas listas para producción incluidas en Open PDF Generator. Puede probarlas y editarlas directamente en su navegador usando el [Playground Web Interactivo](/playground/) o ejecutarlas localmente mediante la CLI y la biblioteca Kotlin.

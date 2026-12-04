@@ -1,3 +1,7 @@
+---
+description: "El LoopElement permite repetir un conjunto de elementos por cada ítem de un arreglo, facilitando la generación de listas y tablas dinámicas. — Open PDF Generator"
+---
+
 # Elemento Loop
 
 El `LoopElement` permite repetir un conjunto de elementos por cada ítem de un arreglo, facilitando la generación de listas y tablas dinámicas.

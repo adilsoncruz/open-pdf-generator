@@ -1,3 +1,7 @@
+---
+description: "Configura encabezados y pies de página fijos que se repiten automáticamente en cada página de tu PDF en Open PDF Generator."
+---
+
 # Encabezado y Pie de Página Fijos
 
 Los encabezados y pies de página fijos son elementos que se repiten en todas las páginas del documento, ideales para logotipos, títulos, numeración de páginas e información legal.

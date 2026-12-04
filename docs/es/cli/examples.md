@@ -1,3 +1,7 @@
+---
+description: "Ejemplos prácticos de la CLI de Open PDF Generator para facturación por lotes, Go, Node.js, Python, Docker y modo serve persistente."
+---
+
 # Ejemplos
 
 ## Generación básica de facturas

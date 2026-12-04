@@ -1,3 +1,7 @@
+---
+description: "Usa SpacerElement (type: spacer) para definir espaciado vertical u horizontal controlado dentro de contenedores y layouts de flujo en Open PDF Generator."
+---
+
 # Elemento Spacer
 
 El `SpacerElement` (`"type": "spacer"`) define un espaciado vacío vertical u horizontal en layouts de flujo, especialmente dentro de contenedores o flujos de posicionamiento relativo donde se requiere una separación dinámica entre elementos.

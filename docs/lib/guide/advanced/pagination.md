@@ -1,3 +1,7 @@
+---
+description: "The library offers automatic and manual pagination control for multi-page documents. — Open PDF Generator"
+---
+
 # Pagination
 
 The library offers automatic and manual pagination control for multi-page documents.

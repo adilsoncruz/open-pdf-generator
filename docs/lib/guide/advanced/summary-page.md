@@ -1,3 +1,7 @@
+---
+description: "The summaryPage configuration allows generating a dedicated closing or summary page appended at the end of the document. — Open PDF Generator"
+---
+
 # Summary Page
 
 The `summaryPage` configuration allows generating a dedicated closing or summary page appended at the end of the document.

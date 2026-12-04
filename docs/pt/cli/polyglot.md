@@ -1,3 +1,7 @@
+---
+description: "Integre a CLI do Open PDF Generator com Go, Node.js, Python, C# e PHP usando binários nativos sem Java, stdin/stdout e modo serve sub-milissegundo."
+---
+
 # Uso em Outras Linguagens (Go, Node.js, Python, C#, PHP)
 
 O Open PDF Generator foi projetado para ser consumido como um gerador universal de PDFs por qualquer stack de backend. Como a CLI aceita entrada por **stdin** e devolve o PDF binário por **stdout**, sua aplicação pode gerar documentos em milissegundos sem salvar arquivos temporários em disco.

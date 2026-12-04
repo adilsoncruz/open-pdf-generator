@@ -1,3 +1,7 @@
+---
+description: "API fluida para crear plantillas programáticamente en Kotlin/Java. — Open PDF Generator"
+---
+
 # TemplateBuilder
 
 API fluida para crear plantillas programáticamente en Kotlin/Java.

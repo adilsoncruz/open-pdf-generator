@@ -1,3 +1,7 @@
+---
+description: "Explore templates JSON prontos para produção (faturas, recibos, relatórios) incluídos no Open PDF Generator e teste ao vivo no Editor Web."
+---
+
 # Exemplos e Modelos Prontos
 
 Explore modelos práticos e prontos para produção inclusos no Open PDF Generator. Você pode testar e personalizar cada um diretamente no navegador usando o [Playground Web Interativo](/playground/) ou executá-los localmente via CLI e biblioteca Kotlin.

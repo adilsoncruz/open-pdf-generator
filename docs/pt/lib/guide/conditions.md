@@ -1,3 +1,7 @@
+---
+description: "A biblioteca suporta renderização condicional de elementos por meio de duas abordagens: - printCondition: Propriedade em qualquer elemento - ConditionalElement."
+---
+
 # Condições
 
 A biblioteca suporta renderização condicional de elementos por meio de duas abordagens:

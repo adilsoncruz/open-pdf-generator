@@ -1,3 +1,7 @@
+---
+description: "El CheckListElement renderiza listas de tareas interactivas con casillas de verificación (rectangulares, redondeadas o circulares). Puede vincularse."
+---
+
 # Elemento Checklist (Lista de Verificación)
 
 El `CheckListElement` renderiza listas de tareas interactivas con casillas de verificación (rectangulares, redondeadas o circulares). Puede vincularse dinámicamente a objetos JSON o mapas de clave/valor.

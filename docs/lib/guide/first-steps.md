@@ -1,3 +1,7 @@
+---
+description: "Learn to generate your first PDF in 5 minutes. — Open PDF Generator"
+---
+
 # First Steps
 
 Learn to generate your first PDF in 5 minutes.

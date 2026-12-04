@@ -1,3 +1,7 @@
+---
+description: "O RichTextElement (type: rich_text) renderiza texto estilizado com formatação Markdown inline (negrito, itálico, cores) em PDFs no Open PDF Generator."
+---
+
 # Elemento Rich Text
 
 O `RichTextElement` (`"type": "rich_text"` ou `"richText"`) renderiza texto embutido com estilos, com suporte leve a formatação Markdown, como negrito (`**bold**`) e itálico (`*italic*`) dentro do mesmo bloco.

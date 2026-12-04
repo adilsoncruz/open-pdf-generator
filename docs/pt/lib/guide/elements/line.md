@@ -1,3 +1,7 @@
+---
+description: "O LineElement desenha linhas retas (horizontais, verticais ou diagonais) para divisores, sublinhados e decorações. — Open PDF Generator"
+---
+
 # Elemento Line
 
 O `LineElement` desenha linhas retas (horizontais, verticais ou diagonais) para divisores, sublinhados e decorações.

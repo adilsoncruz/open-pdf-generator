@@ -1,3 +1,8 @@
+---
+title: ¿Qué es Open PDF Generator?
+description: Resumen de Open PDF Generator — motor cloud-native en Kotlin/Java de JSON a PDF que reemplaza a JasperReports con 8,650 docs/s, arranque de 195.2 ms y editor visual.
+---
+
 # ¿Qué es Open PDF Generator?
 
 **Open PDF Generator** es un motor moderno y de alto throughput en Kotlin/Java para renderizar documentos PDF de nivel empresarial a partir de plantillas JSON declarativas.
@@ -49,7 +54,7 @@ Definir la estructura, la geometría y el estilo del documento en un formato JSO
 | Métrica / Característica | Open PDF Generator | JasperReports 6.21.4 | JasperReports 7.0.3 | Ventaja de Open PDF |
 |:---|:---:|:---:|:---:|:---:|
 | **Throughput (contenedor 2 vCPU)** | **8.650 docs/seg** | 3.338 docs/seg | 3.539 docs/seg | **2.4x - 2.6x más rápido** |
-| **Arranque en Frío (latencia 1er doc)** | **195 ms** | 1.166 ms | 742 ms | **3.8x - 4.3x más rápido** |
+| **Arranque en Frío (latencia 1er doc)** | **195.2 ms** | 1.166 ms | 742.5 ms | **3.8x - 6.0x más rápido** |
 | **Memoria RSS del Contenedor (100k docs)** | **128 MB** *(Cero pausas por GC)* | 164 MB *(Pausas de GC pesadas)* | 171 MB *(Baseline alto)* | **25% menos memoria** |
 | **Huella de Dependencias en Runtime** | **4,0 MB** | 13,6 MB+ (hasta 50MB) | 25,2 MB (modular + JDT) | **6.3x más ligero** |
 | **Formato de Plantilla** | **JSON** declarativo | **JRXML / XML** complejo | **Jackson XML** más estricto | Amigable con Git, sin compilación |
@@ -57,7 +62,7 @@ Definir la estructura, la geometría y el estilo del documento en un formato JSO
 | **API de Streaming** | ✅ `OutputStream` directo | ⚠️ Requiere buffer en memoria | ⚠️ Requiere buffer en memoria | Stream de bytes zero-copy |
 | **Licencia** | **AGPL-3.0** *(Gratis, Copyleft)* | LGPL-3.0 / Comercial | LGPL-3.0 / Comercial | Protección Copyleft |
 
-> 📊 **Explora Toda la Evidencia:** Ve los benchmarks JMH, los resultados de estrés en contenedores cgroup y el análisis de costos cloud FinOps en nuestro [Reporte de Benchmark](/lib/benchmark).
+> 📊 **Explora Toda la Evidencia:** Ve los benchmarks JMH, los resultados de estrés en contenedores cgroup y el análisis de costos cloud FinOps en nuestro [Reporte de Benchmark](/es/lib/benchmark).
 
 ---
 

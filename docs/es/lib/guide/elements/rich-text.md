@@ -1,3 +1,7 @@
+---
+description: "El RichTextElement (\"type\": \"rich_text\" o \"richText\") renderiza texto con estilos inline y soporte ligero para formato Markdown, como negrita (negrita) e itálica."
+---
+
 # Elemento Rich Text
 
 El `RichTextElement` (`"type": "rich_text"` o `"richText"`) renderiza texto con estilos inline y soporte ligero para formato Markdown, como negrita (`**negrita**`) e itálica (`*itálica*`) dentro del mismo bloque.

@@ -1,3 +1,7 @@
+---
+description: "Los Grupos de Elementos (groups) permiten agrupar varios elementos de la plantilla bajo un identificador común de grupo y controlar su impresión simultáneamente."
+---
+
 # Grupos de Elementos
 
 Los Grupos de Elementos (`groups`) permiten agrupar varios elementos de la plantilla bajo un identificador común de grupo y controlar su impresión simultáneamente mediante un único `printCondition`.

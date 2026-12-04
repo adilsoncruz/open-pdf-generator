@@ -1,9 +1,107 @@
-import { defineConfig } from 'vitepress'
+import { defineConfig, type HeadConfig, type PageData } from 'vitepress'
 
+const siteUrl = 'https://adilsoncruz.github.io/open-pdf-generator'
 const githubLink = 'https://github.com/adilsoncruz/open-pdf-generator'
 
+const localeDefaults: Record<string, { description: string; ogLocale: string }> = {
+  en: {
+    description: 'Fast, open-source JSON-to-PDF engine for Kotlin/Java, zero-Java native CLI (Go, Node.js, Python), and visual template editor.',
+    ogLocale: 'en_US'
+  },
+  'pt-BR': {
+    description: 'Engine open-source de alta performance para gerar PDFs a partir de templates JSON em Kotlin/Java, CLI nativa (Go, Node.js, Python) e editor visual.',
+    ogLocale: 'pt_BR'
+  },
+  es: {
+    description: 'Motor open source de alto rendimiento para generar PDFs desde plantillas JSON en Kotlin/Java, CLI nativa (Go, Node.js, Python) y editor visual.',
+    ogLocale: 'es_ES'
+  }
+}
+
+function resolveLocale(relativePath: string): string {
+  if (relativePath.startsWith('pt/')) return 'pt-BR'
+  if (relativePath.startsWith('es/')) return 'es'
+  return 'en'
+}
+
+function toCanonicalUrl(relativePath: string): string {
+  if (relativePath === 'index.md') return `${siteUrl}/`
+  if (relativePath.endsWith('/index.md')) {
+    return `${siteUrl}/${relativePath.slice(0, -'index.md'.length)}`
+  }
+  return `${siteUrl}/${relativePath.replace(/\.md$/, '.html')}`
+}
+
+function isHomePath(relativePath: string): boolean {
+  return relativePath === 'index.md' || relativePath === 'pt/index.md' || relativePath === 'es/index.md'
+}
+
+function buildJsonLd(
+  pageData: PageData,
+  canonicalUrl: string,
+  title: string,
+  description: string,
+  lang: string
+): Record<string, unknown> {
+  const author = { '@type': 'Person', name: 'Adilson Cruz', url: 'https://github.com/adilsoncruz' }
+
+  if (isHomePath(pageData.relativePath)) {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'SoftwareApplication',
+      name: 'Open PDF Generator',
+      applicationCategory: 'DeveloperApplication',
+      operatingSystem: 'Linux, macOS, Windows, JVM',
+      softwareVersion: '1.0.0',
+      license: 'https://www.gnu.org/licenses/agpl-3.0.en.html',
+      url: canonicalUrl,
+      codeRepository: githubLink,
+      description,
+      inLanguage: lang,
+      programmingLanguage: ['Kotlin', 'Java', 'Go', 'Node.js', 'Python'],
+      offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+      author
+    }
+  }
+
+  const faqItems = pageData.frontmatter?.faq
+  if (Array.isArray(faqItems) && faqItems.length > 0) {
+    return {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      name: title,
+      description,
+      url: canonicalUrl,
+      inLanguage: lang,
+      mainEntity: faqItems.map((item: { question: string; answer: string }) => ({
+        '@type': 'Question',
+        name: item.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.answer
+        }
+      }))
+    }
+  }
+
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'TechArticle',
+    headline: title,
+    description,
+    url: canonicalUrl,
+    inLanguage: lang,
+    author,
+    isPartOf: {
+      '@type': 'WebSite',
+      name: 'Open PDF Generator',
+      url: `${siteUrl}/`
+    }
+  }
+}
+
 const shared = {
-  description: 'Open source toolkit for generating PDFs from JSON templates',
+  description: localeDefaults.en.description,
 
   // Base path for GitHub Pages (repo name)
   base: '/open-pdf-generator/',
@@ -15,17 +113,15 @@ const shared = {
 
   head: [
     ['link', { rel: 'icon', href: '/open-pdf-generator/icon.png' }],
+    ['link', { rel: 'alternate', type: 'text/plain', title: 'LLMs.txt', href: `${siteUrl}/llms.txt` }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:title', content: 'Open PDF Generator - Open Source JSON-to-PDF Engine' }],
-    ['meta', { property: 'og:description', content: 'Fast, lightweight JasperReports alternative for Java/Kotlin, CLI and Desktop visual template editor.' }],
-    ['meta', { property: 'og:image', content: 'https://adilsoncruz.github.io/open-pdf-generator/icon.png' }],
+    ['meta', { property: 'og:site_name', content: 'Open PDF Generator' }],
+    ['meta', { property: 'og:image', content: `${siteUrl}/icon.png` }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
-    ['meta', { name: 'twitter:title', content: 'Open PDF Generator - Open Source JSON-to-PDF Engine' }],
-    ['meta', { name: 'twitter:description', content: 'Fast, lightweight JasperReports alternative for Java/Kotlin, CLI and Desktop visual template editor.' }],
-    ['meta', { name: 'twitter:image', content: 'https://adilsoncruz.github.io/open-pdf-generator/icon.png' }],
-    ['meta', { name: 'keywords', content: 'pdf generator, jasperreports alternative, kotlin pdf, java pdf template, open source pdf editor, json to pdf' }],
+    ['meta', { name: 'twitter:image', content: `${siteUrl}/icon.png` }],
+    ['meta', { name: 'keywords', content: 'pdf generator, jasperreports alternative, kotlin pdf, java pdf template, open source pdf editor, json to pdf, go pdf cli, nodejs pdf generator' }],
     ['meta', { name: 'google-site-verification', content: 'OAJZChC0yLVqvLDqnZikKZ-RvgmLSce1RKzVGWZFFUA' }]
-  ],
+  ] as HeadConfig[],
 
   appearance: 'dark',
 
@@ -48,6 +144,7 @@ const en = {
       { text: 'Library', link: '/lib/' },
       { text: 'CLI', link: '/cli/' },
       { text: 'Editor', link: '/editor/' },
+      { text: 'FAQ', link: '/faq' },
       { text: '🎮 Playground', link: '/playground/', target: '_blank' },
       {
         text: '⚡ Benchmark',
@@ -78,7 +175,8 @@ const en = {
             { text: 'Installation', link: '/lib/guide/installation' },
             { text: 'First Steps', link: '/lib/guide/first-steps' },
             { text: 'Templates', link: '/lib/guide/templates' },
-            { text: 'Templates & Examples', link: '/lib/examples/' }
+            { text: 'Templates & Examples', link: '/lib/examples/' },
+            { text: 'FAQ & Comparisons', link: '/faq' }
           ]
         },
         {
@@ -178,6 +276,7 @@ const pt = {
       { text: 'Biblioteca', link: '/pt/lib/' },
       { text: 'CLI', link: '/pt/cli/' },
       { text: 'Editor', link: '/pt/editor/' },
+      { text: 'FAQ', link: '/pt/faq' },
       { text: '🎮 Playground Web', link: '/playground/', target: '_blank' },
       {
         text: '⚡ Benchmark',
@@ -209,7 +308,8 @@ const pt = {
             { text: 'Primeiros Passos', link: '/pt/lib/guide/first-steps' },
             { text: 'Início rápido', link: '/pt/lib/guide/getting-started' },
             { text: 'Templates', link: '/pt/lib/guide/templates' },
-            { text: 'Exemplos e Modelos Prontos', link: '/pt/lib/examples/' }
+            { text: 'Exemplos e Modelos Prontos', link: '/pt/lib/examples/' },
+            { text: 'FAQ e Comparativos', link: '/pt/faq' }
           ]
         },
         {
@@ -315,6 +415,7 @@ const es = {
       { text: 'Biblioteca', link: '/es/lib/' },
       { text: 'CLI', link: '/es/cli/' },
       { text: 'Editor', link: '/es/editor/' },
+      { text: 'FAQ', link: '/es/faq' },
       { text: '🎮 Playground Web', link: '/playground/', target: '_blank' },
       {
         text: '⚡ Benchmark',
@@ -346,7 +447,8 @@ const es = {
             { text: 'Primeros Pasos', link: '/es/lib/guide/first-steps' },
             { text: 'Inicio rápido', link: '/es/lib/guide/getting-started' },
             { text: 'Plantillas', link: '/es/lib/guide/templates' },
-            { text: 'Ejemplos y Plantillas Listas', link: '/es/lib/examples/' }
+            { text: 'Ejemplos y Plantillas Listas', link: '/es/lib/examples/' },
+            { text: 'FAQ y Comparativas', link: '/es/faq' }
           ]
         },
         {
@@ -445,7 +547,29 @@ export default defineConfig({
   ...shared,
   title: 'Open PDF Generator',
   sitemap: {
-    hostname: 'https://adilsoncruz.github.io/open-pdf-generator/'
+    hostname: `${siteUrl}/`
+  },
+  transformHead({ pageData }) {
+    const lang = resolveLocale(pageData.relativePath)
+    const fallback = localeDefaults[lang] ?? localeDefaults.en
+    const canonicalUrl = toCanonicalUrl(pageData.relativePath)
+    const rawTitle = pageData.frontmatter?.title || pageData.title || 'Open PDF Generator'
+    const pageTitle = rawTitle === 'Open PDF Generator'
+      ? 'Open PDF Generator - Open Source JSON-to-PDF Engine'
+      : `${rawTitle} | Open PDF Generator`
+    const pageDescription = pageData.frontmatter?.description || pageData.description || fallback.description
+    const jsonLd = buildJsonLd(pageData, canonicalUrl, pageTitle, pageDescription, lang)
+
+    return [
+      ['link', { rel: 'canonical', href: canonicalUrl }],
+      ['meta', { property: 'og:url', content: canonicalUrl }],
+      ['meta', { property: 'og:title', content: pageTitle }],
+      ['meta', { property: 'og:description', content: pageDescription }],
+      ['meta', { property: 'og:locale', content: fallback.ogLocale }],
+      ['meta', { name: 'twitter:title', content: pageTitle }],
+      ['meta', { name: 'twitter:description', content: pageDescription }],
+      ['script', { type: 'application/ld+json' }, JSON.stringify(jsonLd)]
+    ]
   },
   locales: {
     root: { label: 'English', lang: 'en', ...en },

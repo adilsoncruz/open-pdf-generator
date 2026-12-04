@@ -1,5 +1,7 @@
 ---
 layout: home
+title: Open PDF Generator
+description: Motor open source JSON-a-PDF de alto rendimiento (8,650 docs/s, arranque en frío de 195 ms, 4.0 MB). Alternativa a JasperReports para Kotlin/Java, CLI nativa para Go/Node/Python y editor visual.
 
 hero:
   name: Open PDF Generator
@@ -14,7 +16,7 @@ hero:
       link: /es/lib/guide/getting-started
     - theme: alt
       text: ⚡ Benchmark 2.5x vs Jasper
-      link: /lib/benchmark
+      link: /es/lib/benchmark
     - theme: alt
       text: 🚀 Guía Go & Node
       link: /es/cli/examples
@@ -34,7 +36,7 @@ features:
       src: /icons/editor.svg
     title: Editor Visual de Plantillas
     details: Aplicación desktop con el design system Studio Slate, múltiples pestañas, canvas con drag-and-drop y previsualización de PDF en tiempo real.
-    link: /editor/index.html
+    link: /es/editor/
     linkText: Explorar el Editor
 
   - icon:
@@ -47,8 +49,8 @@ features:
   - icon:
       src: /icons/speed.svg
     title: 2.5x Más Rápido que JasperReports
-    details: 8.650 docs/seg en contenedores, arranque en frío de 195ms (4.3x más rápido) y una huella de solo 4,0MB. Cero bloqueos por GC bajo estrés de 100k documentos.
-    link: /lib/benchmark
+    details: 8.650 docs/seg en contenedores, arranque en frío de 195,2ms (3.8x–6.0x más rápido) y una huella de solo 4,0MB. Cero bloqueos por GC bajo estrés de 100k documentos.
+    link: /es/lib/benchmark
     linkText: Ver el Reporte de Benchmark
 
   - icon:
@@ -147,6 +149,16 @@ execFileSync('pdf-generator', [
 Compara Open PDF Generator con las principales herramientas en **Java**, **Go** y **Node.js**:
 
 <UnifiedBenchmarkChart />
+
+<div class="vp-doc">
+
+| Ecosistema | Carga de Prueba | Open PDF Generator | Herramienta Base | Mejora |
+|:---|:---|:---|:---|:---|
+| **Java / Kotlin (JVM)** | 100k facturas (2 vCPU) | **8,650 docs/s** (`195.2 ms` arranque) | JasperReports 7 (`3,539/s`) / 6 (`3,338/s`) | **2.4x – 2.6x más rápido** |
+| **Go (CLI Nativa)** | Factura PDF (`serve`) | **0.60 ms p50** (cero Java) | Maroto (`5.74 ms p50`) | **9.6x más rápido** |
+| **Node.js (CLI Nativa)** | Factura PDF (`serve`) | **0.57 ms p50** (cero Java) | pdfmake (`6.95 ms p50`) | **12.2x más rápido** |
+
+</div>
 
 ## Instalación
 

@@ -6,7 +6,7 @@
   "description": "Documentation for Open PDF Generator",
   "scripts": {
     "dev": "vitepress dev",
-    "build": "vitepress build",
+    "build": "vitepress build && node scripts/generate-llms.mjs",
     "preview": "vitepress preview",
     "test": "playwright test"
   },

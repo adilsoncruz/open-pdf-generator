@@ -1,3 +1,7 @@
+---
+description: "Templates são definidos em JSON e descrevem o layout e o conteúdo do PDF. — Open PDF Generator"
+---
+
 # Templates
 
 Templates são definidos em JSON e descrevem o layout e o conteúdo do PDF.

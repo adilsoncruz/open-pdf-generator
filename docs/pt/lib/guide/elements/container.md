@@ -1,3 +1,7 @@
+---
+description: "O ContainerElement funciona como uma caixa delimitadora e um contexto de layout relativo para múltiplos elementos filhos. Ele permite aninhar elementos, aplicar."
+---
+
 # Elemento Container
 
 O `ContainerElement` funciona como uma caixa delimitadora e um contexto de layout relativo para múltiplos elementos filhos. Ele permite aninhar elementos, aplicar estilos de fundo e bordas e estruturar layouts dinâmicos de documentos.

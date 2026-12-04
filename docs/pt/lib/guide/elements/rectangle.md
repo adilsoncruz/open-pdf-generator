@@ -1,3 +1,7 @@
+---
+description: "O RectangleElement desenha retângulos para fundos, bordas, divisores e decorações visuais. — Open PDF Generator"
+---
+
 # Elemento Rectangle
 
 O `RectangleElement` desenha retângulos para fundos, bordas, divisores e decorações visuais.

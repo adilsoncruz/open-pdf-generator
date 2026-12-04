@@ -1,3 +1,7 @@
+---
+description: "O LinkElement (type: link) renderiza hiperlinks clicáveis em documentos PDF com anotação de URL e estilização completa no Open PDF Generator."
+---
+
 # Elemento Link
 
 O `LinkElement` (`"type": "link"`) renderiza um hiperlink clicável no documento PDF. Ele se comporta como um elemento de texto com uma anotação de URL associada, que o leitor pode clicar para abrir em um navegador externo.

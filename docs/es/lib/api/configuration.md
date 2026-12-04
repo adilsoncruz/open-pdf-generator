@@ -1,3 +1,7 @@
+---
+description: "Guía completa de las opciones de configuración de PDFGenerator. — Open PDF Generator"
+---
+
 # Configuración
 
 Guía completa de las opciones de configuración de PDFGenerator.

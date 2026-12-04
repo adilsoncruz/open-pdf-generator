@@ -1,6 +1,11 @@
+---
+title: Benchmark — Open PDF Generator vs JasperReports
+description: Benchmark en contenedor de 100,000 facturas comparando Open PDF Generator con JasperReports 6.21.4 y 7.0.3 — 8,650 docs/s, arranque en frío de 195.2 ms, 128.1 MB RSS y JAR de 4.0 MB.
+---
+
 # Benchmark: Open PDF Generator vs JasperReports
 
-> **Resumen ejecutivo:** En pruebas de benchmark exhaustivas y contenedorizadas comparando **Open PDF Generator** contra **JasperReports 6.21.4** bajo cargas de trabajo idénticas y runtimes de JVM 21, Open PDF Generator entregó **hasta 4.7x menos latencia**, **arranque en frío 5.4x más rápido**, **41.6% menos RAM en contenedor** y **149% más throughput** bajo pruebas de estrés de 100,000 documentos únicos.
+> **Resumen ejecutivo:** En pruebas contenedorizadas en JVM 21 comparando **Open PDF Generator** contra **JasperReports 6.21.4** y **JasperReports 7.0.3** bajo cargas idénticas de 100,000 facturas únicas (2 vCPUs, 1 GB RAM), Open PDF Generator alcanzó **8,650 docs/s** (**throughput 2.4x–2.6x mayor**), **arranque en frío de 195.2 ms** (**3.8x–6.0x más rápido**), **22%–25% menos RAM RSS** y una **huella de 4.0 MB** (**3.4x–6.3x más liviana**).
 
 ---
 
@@ -17,19 +22,19 @@ Open PDF Generator fue construido desde cero para arquitecturas modernas de micr
     <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">0.50 ms vs 2.24 ms por factura comercial estándar.</div>
   </div>
   <div style="padding: 18px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-soft);">
-    <div style="font-size: 1.75rem; font-weight: 700; color: #10b981;">273 ms</div>
+    <div style="font-size: 1.75rem; font-weight: 700; color: #10b981;">195.2 ms</div>
     <div style="font-weight: 600; margin: 4px 0;">Arranque en Frío</div>
-    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">Arranque 5.4x más rápido que Jasper (1,166 ms). Hecho para Serverless.</div>
+    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">3.8x más rápido que Jasper 7 (742.5 ms) y 6.0x más rápido que Jasper 6 (1,166 ms).</div>
   </div>
   <div style="padding: 18px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-soft);">
     <div style="font-size: 1.75rem; font-weight: 700; color: #8b5cf6;">4.0 MB</div>
     <div style="font-weight: 600; margin: 4px 0;">Huella de Dependencias</div>
-    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">Distribución 3.4x más liviana. Sin Apache Commons ni el compilador ECJ.</div>
+    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">Distribución 3.4x–6.3x más liviana (vs 13.6 MB Jasper 6 / 25.2 MB Jasper 7).</div>
   </div>
   <div style="padding: 18px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-soft);">
-    <div style="font-size: 1.75rem; font-weight: 700; color: #f59e0b;">-41.6%</div>
+    <div style="font-size: 1.75rem; font-weight: 700; color: #f59e0b;">-25.2%</div>
     <div style="font-weight: 600; margin: 4px 0;">RAM Física del Contenedor</div>
-    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">75.2 MB vs 128.8 MB de RSS pico. Reduce drásticamente el riesgo de OOMKilled.</div>
+    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">128.1 MB vs 171.2 MB (Jasper 7) / 164.0 MB (Jasper 6) de RSS en 100k docs.</div>
   </div>
 </div>
 
@@ -51,7 +56,7 @@ Para evaluar la resiliencia en el mundo real sin caching, ejecutamos **100,000 f
 | **Memoria RSS del proceso (SO)** | **128.1 MB** | 164.0 MB | 171.2 MB | **25% menos memoria física** |
 | **Memoria pico del cgroup** | **130.3 MB** | 164.5 MB | 171.5 MB | **41 MB de margen de seguridad vs OOM** |
 | **Pico de utilización de CPU** | **100.0%** (2 núcleos saturados) | 35.0% (locks internos) | 35.0% (locks internos) | Escalabilidad real multi-núcleo |
-| **Arranque en frío (1er doc)** | **195.2 ms** | 1,166.0 ms | 742.5 ms | **3.8x - 4.3x más rápido** |
+| **Arranque en frío (1er doc)** | **195.2 ms** | 1,166.0 ms | 742.5 ms | **3.8x - 6.0x más rápido** |
 | **Huella de dependencias en runtime** | **4.0 MB** | 13.6 MB (hasta 50MB) | 25.2 MB (modular + JDT) | **JAR 6.3x más liviano** |
 
 ```mermaid
@@ -103,7 +108,7 @@ Los arranques en frío determinan la experiencia de usuario en runtimes serverle
 
 | Métrica | Open PDF Generator | JasperReports | Ventaja arquitectónica |
 |---|---|---|---|
-| **Arranque en frío (1er documento)** | **195.2 ms** | 742.5 ms (v7) / 1,166.0 ms (v6) | Arranque **3.8x - 4.3x más rápido** |
+| **Arranque en frío (1er documento)** | **195.2 ms** | 742.5 ms (v7) / 1,166.0 ms (v6) | Arranque **3.8x - 6.0x más rápido** |
 | **Preparación de plantilla** | **Parseo instantáneo de JSON (< 1 ms)** | Requiere compilación XML | No necesita compilador de bytecode |
 | **Tamaño del JAR del paquete** | **4.0 MB** | 13.6 MB (v6) / 25.2 MB (v7 + JDT) | Huella **3.4x - 6.3x más pequeña** |
 

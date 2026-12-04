@@ -1,3 +1,7 @@
+---
+description: "O TextElement renderiza textos estáticos ou dinâmicos com suporte a data binding, transformações e estilos avançados. — Open PDF Generator"
+---
+
 # Elemento Text
 
 O `TextElement` renderiza textos estáticos ou dinâmicos com suporte a data binding, transformações e estilos avançados.

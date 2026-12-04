@@ -1,5 +1,7 @@
 ---
 layout: home
+title: Open PDF Generator
+description: Fast, open-source JSON-to-PDF engine (8,650 docs/sec, 195 ms cold start, 4.0 MB). JasperReports alternative for Kotlin/Java, zero-Java native CLI for Go/Node/Python, and visual editor.
 
 hero:
   name: Open PDF Generator
@@ -47,7 +49,7 @@ features:
   - icon:
       src: /icons/speed.svg
     title: 2.5x Faster vs JasperReports
-    details: 8,650 docs/sec in containers, 195ms cold-start (4.3x faster), and 4.0MB footprint. Zero GC lockups under 100k document stress.
+    details: 8,650 docs/sec in containers, 195.2ms cold-start (3.8x–6.0x faster), and 4.0MB footprint. Zero GC lockups under 100k document stress.
     link: /lib/benchmark
     linkText: View Benchmark Report
 
@@ -148,6 +150,16 @@ Compare Open PDF Generator against the standard reporting and PDF tools across *
 
 <UnifiedBenchmarkChart />
 
+<div class="vp-doc">
+
+| Ecosystem | Workload | Open PDF Generator | Baseline Tool | Speedup |
+|:---|:---|:---|:---|:---|
+| **Java / Kotlin (JVM)** | 100k invoices (2 vCPU) | **8,650 docs/sec** (`195.2 ms` cold start) | JasperReports 7 (`3,539/s`) / 6 (`3,338/s`) | **2.4x – 2.6x faster** |
+| **Go (Native CLI)** | Invoice PDF (`serve`) | **0.60 ms p50** (zero Java) | Maroto (`5.74 ms p50`) | **9.6x faster** |
+| **Node.js (Native CLI)** | Invoice PDF (`serve`) | **0.57 ms p50** (zero Java) | pdfmake (`6.95 ms p50`) | **12.2x faster** |
+
+</div>
+
 ## Installation
 
 Add to your project with Gradle, Maven, or download the standalone native binary directly:
@@ -214,6 +226,7 @@ dependencies {
 | [Engine Documentation](/lib/) | Learn how to use the PDF Generator library |
 | [Editor Documentation](/editor/index.html) | Create templates visually with the desktop app |
 | [Examples](/lib/examples/) | Real-world template examples |
+| [FAQ & Comparisons](/faq) | Answers on JasperReports migration, Go/Node CLI, and licensing |
 
 </div>
 

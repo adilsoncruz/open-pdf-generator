@@ -1,3 +1,7 @@
+---
+description: "Baixe o Open PDF Studio — editor visual desktop e web de templates para Open PDF Generator com canvas drag-and-drop, multi-abas e pré-visualização de PDF em tempo real para macOS, Windows e Linux."
+---
+
 <script setup>
 import { ref, onMounted } from 'vue'
 

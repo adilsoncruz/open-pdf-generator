@@ -1,3 +1,7 @@
+---
+description: "O BarcodeElement gera QR Codes e códigos de barras dinamicamente a partir dos dados vinculados. — Open PDF Generator"
+---
+
 # Elemento Barcode
 
 O `BarcodeElement` gera QR Codes e códigos de barras dinamicamente a partir dos dados vinculados.

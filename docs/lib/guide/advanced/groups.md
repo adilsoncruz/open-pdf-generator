@@ -1,3 +1,7 @@
+---
+description: "Bundle multiple PDF template elements into reusable Element Groups to control conditional printing and shared layout behavior in Open PDF Generator."
+---
+
 # Element Groups
 
 Element Groups (`groups`) allow you to bundle multiple template elements together under a common group identifier and control their printing simultaneously using a single `printCondition`.

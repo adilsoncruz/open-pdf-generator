@@ -1,3 +1,7 @@
+---
+description: "Añade marcas de agua de texto o imagen configurables (opacidad, rotación y posición) a las páginas PDF con Open PDF Generator."
+---
+
 # Marca de Agua
 
 El PDF Generator soporta marcas de agua de texto e imagen configuradas dentro de `pageSettings`. Las marcas de agua pueden aplicarse a todas las páginas con opacidad, rotación y renderización condicional personalizadas.

@@ -1,3 +1,7 @@
+---
+description: "Documentación de la librería Kotlin y Java de Open PDF Generator — motor JSON-a-PDF de alto rendimiento con data binding, paginación, tablas y streaming zero-copy."
+---
+
 # Motor de Generación de PDF
 
 El Motor de Generación de PDF es una librería Kotlin/Java de alto rendimiento para generar PDFs a partir de plantillas JSON.

@@ -1,3 +1,7 @@
+---
+description: "Multi-language PDF benchmark: Open PDF Generator native CLI serve mode achieves 0.60 ms p50 in Go (9.6x faster than Maroto) and 0.57 ms p50 in Node.js (12.2x faster than pdfmake) with zero Java installed."
+---
+
 # Benchmark: Open PDF Generator CLI vs Maroto (Go) vs pdfmake (Node.js)
 
 Reproducible comparison of the **Open PDF Generator CLI running in Docker** against the two most popular PDF libraries used by Go and Node.js services, under identical data volumes, container limits and trial counts.

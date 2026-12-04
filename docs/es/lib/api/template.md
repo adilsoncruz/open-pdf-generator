@@ -1,3 +1,7 @@
+---
+description: "Clase que representa una plantilla PDF cargada y validada. — Open PDF Generator"
+---
+
 # Template
 
 Clase que representa una plantilla PDF cargada y validada.

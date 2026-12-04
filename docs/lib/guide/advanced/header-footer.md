@@ -1,3 +1,7 @@
+---
+description: "Fixed headers and footers are elements that repeat on all pages of the document, ideal for logos, titles, page numbering, and legal information. — Open PDF Generator"
+---
+
 # Fixed Header & Footer
 
 Fixed headers and footers are elements that repeat on all pages of the document, ideal for logos, titles, page numbering, and legal information.

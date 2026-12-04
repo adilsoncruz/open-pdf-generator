@@ -1,6 +1,11 @@
+---
+title: Benchmark — Open PDF Generator vs JasperReports
+description: Containerized 100,000-invoice benchmark comparing Open PDF Generator against JasperReports 6.21.4 and 7.0.3 — 8,650 docs/sec throughput, 195.2 ms cold start, 128.1 MB RSS, and 4.0 MB JAR footprint.
+---
+
 # Benchmark: Open PDF Generator vs JasperReports
 
-> **Executive Summary:** In comprehensive, containerized benchmark tests comparing **Open PDF Generator** against **JasperReports 6.21.4** under identical workloads and JVM 21 runtimes, Open PDF Generator delivered **up to 4.7x lower latency**, **5.4x faster cold start**, **41.6% lower container RAM**, and **149% higher throughput** under stress tests of 100,000 unique documents.
+> **Executive Summary:** In containerized JVM 21 benchmark tests comparing **Open PDF Generator** against **JasperReports 6.21.4** and **JasperReports 7.0.3** under identical 100,000-invoice workloads (2 vCPUs, 1 GB RAM), Open PDF Generator delivered **8,650 docs/sec** (**2.4x–2.6x higher throughput**), **195.2 ms cold start** (**3.8x–6.0x faster**), **22%–25% lower container RSS memory**, and a **4.0 MB dependency footprint** (**3.4x–6.3x lighter**).
 
 ---
 
@@ -17,19 +22,19 @@ Open PDF Generator was built from the ground up for modern microservices and web
     <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">0.50 ms vs 2.24 ms per standard commercial invoice.</div>
   </div>
   <div style="padding: 18px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-soft);">
-    <div style="font-size: 1.75rem; font-weight: 700; color: #10b981;">273 ms</div>
+    <div style="font-size: 1.75rem; font-weight: 700; color: #10b981;">195.2 ms</div>
     <div style="font-weight: 600; margin: 4px 0;">Cold Start Time</div>
-    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">5.4x faster boot than Jasper (1,166 ms). Built for Serverless.</div>
+    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">3.8x faster than Jasper 7 (742.5 ms) and 6.0x faster than Jasper 6 (1,166 ms).</div>
   </div>
   <div style="padding: 18px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-soft);">
     <div style="font-size: 1.75rem; font-weight: 700; color: #8b5cf6;">4.0 MB</div>
     <div style="font-weight: 600; margin: 4px 0;">Dependency Footprint</div>
-    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">3.4x lighter distribution. Zero Apache Commons or ECJ compiler bloat.</div>
+    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">3.4x–6.3x lighter distribution (vs 13.6 MB Jasper 6 / 25.2 MB Jasper 7).</div>
   </div>
   <div style="padding: 18px; border: 1px solid var(--vp-c-divider); border-radius: 12px; background: var(--vp-c-bg-soft);">
-    <div style="font-size: 1.75rem; font-weight: 700; color: #f59e0b;">-41.6%</div>
+    <div style="font-size: 1.75rem; font-weight: 700; color: #f59e0b;">-25.2%</div>
     <div style="font-weight: 600; margin: 4px 0;">Physical Container RAM</div>
-    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">75.2 MB vs 128.8 MB peak RSS. Drastically lowers OOMKilled risk.</div>
+    <div style="font-size: 0.85rem; color: var(--vp-c-text-2);">128.1 MB vs 171.2 MB (Jasper 7) / 164.0 MB (Jasper 6) peak RSS on 100k docs.</div>
   </div>
 </div>
 
@@ -51,7 +56,7 @@ To evaluate real-world resilience without caching, we ran **100,000 unique comme
 | **Process RSS Memory (SO)** | **128.1 MB** | 164.0 MB | 171.2 MB | **25% lower physical memory** |
 | **Cgroup Peak Memory** | **130.3 MB** | 164.5 MB | 171.5 MB | **41 MB safety buffer vs OOM** |
 | **CPU Utilization Peak** | **100.0%** (2 cores saturated) | 35.0% (internal locks) | 35.0% (internal locks) | True multi-core scalability |
-| **Cold Start (1st Doc)** | **195.2 ms** | 1,166.0 ms | 742.5 ms | **3.8x - 4.3x faster** |
+| **Cold Start (1st Doc)** | **195.2 ms** | 1,166.0 ms | 742.5 ms | **3.8x - 6.0x faster** |
 | **Runtime Dependency Footprint** | **4.0 MB** | 13.6 MB (up to 50MB) | 25.2 MB (modular + JDT) | **6.3x lighter JAR size** |
 
 ```mermaid
@@ -103,7 +108,7 @@ Cold starts dictate user experience in serverless runtimes (AWS Lambda, Google C
 
 | Metric | Open PDF Generator | JasperReports | Architectural Advantage |
 |---|---|---|---|
-| **Cold Start (1st Document)** | **195.2 ms** | 742.5 ms (v7) / 1,166.0 ms (v6) | **3.8x - 4.3x faster** boot |
+| **Cold Start (1st Document)** | **195.2 ms** | 742.5 ms (v7) / 1,166.0 ms (v6) | **3.8x - 6.0x faster** boot |
 | **Template Preparation** | **Instant JSON Parse (< 1 ms)** | Requires XML compilation | No bytecode compiler needed |
 | **Package JAR Size** | **4.0 MB** | 13.6 MB (v6) / 25.2 MB (v7 + JDT) | **3.4x - 6.3x smaller** footprint |
 

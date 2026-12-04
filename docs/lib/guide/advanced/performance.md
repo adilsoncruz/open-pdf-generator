@@ -1,3 +1,7 @@
+---
+description: "Optimization guide for high-performance PDF generation. — Open PDF Generator"
+---
+
 # Performance
 
 Optimization guide for high-performance PDF generation.

@@ -1,3 +1,7 @@
+---
+description: "By default, all elements use absolute positioning with fixed X and Y coordinates. Starting with version 1.1, you can use relative positioning to create dynamic."
+---
+
 # Element Positioning
 
 By default, all elements use absolute positioning with fixed X and Y coordinates. Starting with version 1.1, you can use **relative positioning** to create dynamic layouts.

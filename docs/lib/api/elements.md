@@ -1,3 +1,7 @@
+---
+description: "Complete reference of all available elements for templates. — Open PDF Generator"
+---
+
 # Elements
 
 Complete reference of all available elements for templates.

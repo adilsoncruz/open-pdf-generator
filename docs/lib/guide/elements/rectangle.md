@@ -1,3 +1,7 @@
+---
+description: "The RectangleElement draws rectangles for backgrounds, borders, dividers, and visual decorations. — Open PDF Generator"
+---
+
 # Rectangle Element
 
 The `RectangleElement` draws rectangles for backgrounds, borders, dividers, and visual decorations.

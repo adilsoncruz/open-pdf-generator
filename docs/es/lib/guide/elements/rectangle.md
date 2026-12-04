@@ -1,3 +1,7 @@
+---
+description: "El RectangleElement dibuja rectángulos para fondos, bordes, divisores y decoraciones visuales. — Open PDF Generator"
+---
+
 # Elemento Rectangle
 
 El `RectangleElement` dibuja rectángulos para fondos, bordes, divisores y decoraciones visuales.

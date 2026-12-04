@@ -1,3 +1,7 @@
+---
+description: "La librería ofrece control de paginación automático y manual para documentos de varias páginas. — Open PDF Generator"
+---
+
 # Paginación
 
 La librería ofrece control de paginación automático y manual para documentos de varias páginas.

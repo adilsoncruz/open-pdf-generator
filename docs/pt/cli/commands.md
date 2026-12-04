@@ -1,3 +1,7 @@
+---
+description: "Referência completa de comandos da CLI do Open PDF Generator: generate, validate, serve (modo persistente de baixa latência) e opções de schema."
+---
+
 # Comandos
 
 ## generate

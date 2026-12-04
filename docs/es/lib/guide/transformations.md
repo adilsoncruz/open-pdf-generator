@@ -1,3 +1,7 @@
+---
+description: "Las transformaciones permiten modificar los valores antes de mostrarlos en el PDF, usando la sintaxis de pipe |. — Open PDF Generator"
+---
+
 # Transformaciones (Pipes)
 
 Las transformaciones permiten modificar los valores antes de mostrarlos en el PDF, usando la sintaxis de pipe `|`.

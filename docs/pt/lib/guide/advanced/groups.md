@@ -1,3 +1,7 @@
+---
+description: "Os Grupos de Elementos (groups) permitem reunir vários elementos do template sob um identificador de grupo comum e controlar a impressão de todos eles ao mesmo."
+---
+
 # Grupos de Elementos
 
 Os Grupos de Elementos (`groups`) permitem reunir vários elementos do template sob um identificador de grupo comum e controlar a impressão de todos eles ao mesmo tempo com um único `printCondition`.

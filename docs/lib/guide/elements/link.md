@@ -1,3 +1,7 @@
+---
+description: "LinkElement (type: link) renders clickable hyperlinks in PDF documents with URL annotations, custom styling, and dynamic data binding in Open PDF Generator."
+---
+
 # Link Element
 
 The `LinkElement` (`"type": "link"`) renders a clickable hyperlink in the PDF document. It behaves like a text element with an associated URL annotation that readers can click to open in an external web browser.

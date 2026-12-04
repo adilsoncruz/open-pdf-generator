@@ -1,3 +1,7 @@
+---
+description: "Explore practical, production-ready JSON PDF templates (invoices, receipts, reports) included with Open PDF Generator and test them live in the Web Editor."
+---
+
 # Examples & Ready-to-Use Templates
 
 Explore practical, battle-tested templates included with Open PDF Generator. You can test and modify them directly in your browser using the [Interactive Web Playground](/playground/) or run them locally via CLI and Kotlin.

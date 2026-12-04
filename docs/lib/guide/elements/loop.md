@@ -1,3 +1,7 @@
+---
+description: "The LoopElement allows repeating a set of elements for each item in an array, facilitating the generation of dynamic lists and tables. — Open PDF Generator"
+---
+
 # Loop Element
 
 The `LoopElement` allows repeating a set of elements for each item in an array, facilitating the generation of dynamic lists and tables.

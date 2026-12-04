@@ -1,3 +1,7 @@
+---
+description: "Welcome to PDF Generator Library! This guide will help you create your first PDF in minutes. — Open PDF Generator"
+---
+
 # Getting Started
 
 Welcome to PDF Generator Library! This guide will help you create your first PDF in minutes.

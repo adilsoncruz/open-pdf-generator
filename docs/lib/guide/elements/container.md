@@ -1,3 +1,7 @@
+---
+description: "Use ContainerElement to group nested elements with relative layout, borders, padding, and background styling in Open PDF Generator JSON templates."
+---
+
 # Container Element
 
 The `ContainerElement` acts as a bounding box and relative layout context for multiple child elements. It allows nesting elements, applying background styling and borders, and structuring dynamic document layouts.

@@ -1,3 +1,7 @@
+---
+description: "Documentação da biblioteca Kotlin e Java do Open PDF Generator — engine JSON-para-PDF de alta performance com data binding, paginação, tabelas e streaming zero-copy."
+---
+
 # Engine PDF Generator
 
 A Engine PDF Generator é uma biblioteca Kotlin/Java de alta performance para gerar PDFs a partir de templates JSON.

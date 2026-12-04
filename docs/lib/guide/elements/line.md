@@ -1,3 +1,7 @@
+---
+description: "The LineElement draws straight lines (horizontal, vertical, or diagonal) for dividers, underlines, and decorations. — Open PDF Generator"
+---
+
 # Line Element
 
 The `LineElement` draws straight lines (horizontal, vertical, or diagonal) for dividers, underlines, and decorations.

@@ -1,3 +1,7 @@
+---
+description: "Classe principal para geração de PDFs a partir de templates. — Open PDF Generator"
+---
+
 # PDFGenerator
 
 Classe principal para geração de PDFs a partir de templates.

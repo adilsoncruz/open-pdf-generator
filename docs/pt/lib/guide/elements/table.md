@@ -1,3 +1,7 @@
+---
+description: "O TableElement renderiza dados tabulares com suporte a paginação automática, cabeçalhos fixos e estilos personalizáveis. — Open PDF Generator"
+---
+
 # Elemento Table
 
 O `TableElement` renderiza dados tabulares com suporte a paginação automática, cabeçalhos fixos e estilos personalizáveis.

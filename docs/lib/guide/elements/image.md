@@ -1,3 +1,7 @@
+---
+description: "The ImageElement inserts images into the PDF from URLs, local files, or base64 data with fit and alignment control. — Open PDF Generator"
+---
+
 # Image Element
 
 The `ImageElement` inserts images into the PDF from URLs, local files, or base64 data with fit and alignment control.

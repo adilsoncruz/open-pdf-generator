@@ -1,3 +1,7 @@
+---
+description: "La CLI de Open PDF Generator está disponible en tres formatos: Binario Nativo Autónomo (GraalVM, sin necesidad de Java), Contenedor Docker y JAR Autónomo (JVM 17+)."
+---
+
 # Instalación de la CLI
 
 La CLI de Open PDF Generator está disponible en tres formatos: **Binario Nativo Autónomo** (GraalVM, sin necesidad de Java), **Contenedor Docker** y **JAR Autónomo** (JVM 17+).

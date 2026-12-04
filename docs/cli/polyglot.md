@@ -1,3 +1,7 @@
+---
+description: "The Open PDF Generator CLI is designed as a universal PDF generation backend for any technology stack. By supporting stdin input and stdout binary streaming."
+---
+
 # Multi-Language Integration (Go, Node.js, Python, C#, PHP)
 
 The Open PDF Generator CLI is designed as a universal PDF generation backend for any technology stack. By supporting **stdin** input and **stdout** binary streaming, your application can generate PDFs in milliseconds without writing temporary files to disk.

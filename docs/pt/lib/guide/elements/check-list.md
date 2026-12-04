@@ -1,3 +1,7 @@
+---
+description: "Renderize checklists e listas de tarefas com caixas de seleção estilizadas e data binding dinâmico usando CheckListElement no Open PDF Generator."
+---
+
 # Elemento Checklist (Lista de Verificação)
 
 O `CheckListElement` renderiza listas de tarefas com caixas de seleção interativas (retangulares, arredondadas ou circulares). Pode ser vinculado dinamicamente a objetos JSON ou mapas chave/valor.

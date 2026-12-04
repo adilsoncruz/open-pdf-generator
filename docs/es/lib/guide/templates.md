@@ -1,3 +1,7 @@
+---
+description: "Las plantillas se definen en JSON y describen el layout y el contenido del PDF. — Open PDF Generator"
+---
+
 # Plantillas
 
 Las plantillas se definen en JSON y describen el layout y el contenido del PDF.

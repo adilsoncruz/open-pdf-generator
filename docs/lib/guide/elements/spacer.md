@@ -1,3 +1,7 @@
+---
+description: "SpacerElement (type: spacer) defines empty vertical or horizontal spacing in flow layouts, containers, and relative positioning in Open PDF Generator."
+---
+
 # Spacer Element
 
 The `SpacerElement` (`"type": "spacer"`) defines empty vertical or horizontal spacing in flow layouts, especially within containers or relative positioning flows where dynamic separation between elements is required.

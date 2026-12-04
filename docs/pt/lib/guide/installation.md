@@ -1,3 +1,7 @@
+---
+description: "Adicione a PDF Generator Library ao seu projeto usando o JitPack. — Open PDF Generator"
+---
+
 # Instalação
 
 Adicione a PDF Generator Library ao seu projeto usando o JitPack.

@@ -1,3 +1,7 @@
+---
+description: "O ListElement renderiza listas demarcadas, numeradas ou estilizadas de itens, com suporte a data binding dinâmico, quebra de linha automática (multiline)."
+---
+
 # Elemento List (Lista)
 
 O `ListElement` renderiza listas demarcadas, numeradas ou estilizadas de itens, com suporte a data binding dinâmico, quebra de linha automática (multiline), espaçamento customizado e paginação automática entre páginas.

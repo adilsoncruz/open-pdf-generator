@@ -1,3 +1,7 @@
+---
+description: "Domine o posicionamento absoluto (coordenadas X/Y) e o posicionamento relativo em layouts dinâmicos de templates PDF no Open PDF Generator."
+---
+
 # Posicionamento de Elementos
 
 Por padrão, todos os elementos usam posicionamento absoluto com coordenadas X e Y fixas. A partir da versão 1.1, você pode usar **posicionamento relativo** para criar layouts dinâmicos.

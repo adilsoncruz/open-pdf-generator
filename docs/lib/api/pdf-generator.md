@@ -1,3 +1,7 @@
+---
+description: "Main class for generating PDFs from templates. — Open PDF Generator"
+---
+
 # PDFGenerator
 
 Main class for generating PDFs from templates.

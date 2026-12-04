@@ -1,3 +1,7 @@
+---
+description: "O ConditionalElement permite agrupar múltiplos elementos sob uma única condição, renderizando-os apenas quando a condição for satisfeita. — Open PDF Generator"
+---
+
 # Elemento Conditional
 
 O `ConditionalElement` permite agrupar múltiplos elementos sob uma única condição, renderizando-os apenas quando a condição for satisfeita.

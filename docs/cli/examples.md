@@ -1,3 +1,7 @@
+---
+description: "Practical Open PDF Generator CLI usage examples for batch invoicing, Go, Node.js, Python, Docker pipelines, and persistent serve mode."
+---
+
 # Examples
 
 ## Basic Invoice Generation

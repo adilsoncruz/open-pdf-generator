@@ -1,3 +1,8 @@
+---
+title: What is Open PDF Generator?
+description: Overview of Open PDF Generator — a cloud-native Kotlin/Java JSON-to-PDF engine replacing JasperReports with 8,650 docs/sec throughput, 195.2 ms cold start, and a visual studio.
+---
+
 # What is Open PDF Generator?
 
 **Open PDF Generator** is a modern, high-throughput Kotlin/Java engine for rendering enterprise-grade PDF documents from declarative JSON templates.
@@ -49,7 +54,7 @@ You define document structure, geometry, and styling in a clean JSON format and 
 | Metric / Feature | Open PDF Generator | JasperReports 6.21.4 | JasperReports 7.0.3 | Open PDF Advantage |
 |:---|:---:|:---:|:---:|:---:|
 | **Throughput (2 vCPU container)** | **8,650 docs/sec** | 3,338 docs/sec | 3,539 docs/sec | **2.4x - 2.6x faster** |
-| **Cold Start (1st doc latency)** | **195 ms** | 1,166 ms | 742 ms | **3.8x - 4.3x faster** |
+| **Cold Start (1st doc latency)** | **195.2 ms** | 1,166 ms | 742.5 ms | **3.8x - 6.0x faster** |
 | **Container RSS Memory (100k docs)** | **128 MB** *(Zero GC stalls)* | 164 MB *(Heavy GC pauses)* | 171 MB *(High baseline)* | **25% lower memory** |
 | **Runtime Dependency Footprint** | **4.0 MB** | 13.6 MB+ (up to 50MB) | 25.2 MB (modular + JDT) | **6.3x lighter** |
 | **Template Format** | Declarative **JSON** | Complex **JRXML / XML** | Stricter **Jackson XML** | Git-friendly, no compilation |

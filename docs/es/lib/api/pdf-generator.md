@@ -1,3 +1,7 @@
+---
+description: "Clase principal para generar PDFs a partir de plantillas. — Open PDF Generator"
+---
+
 # PDFGenerator
 
 Clase principal para generar PDFs a partir de plantillas.

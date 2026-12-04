@@ -1,3 +1,7 @@
+---
+description: "The library supports conditional rendering of elements through two approaches: - printCondition: Property on any element - ConditionalElement: Dedicated element."
+---
+
 # Conditions
 
 The library supports conditional rendering of elements through two approaches:

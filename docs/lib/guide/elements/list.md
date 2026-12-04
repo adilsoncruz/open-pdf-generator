@@ -1,3 +1,7 @@
+---
+description: "Render bulleted, numbered, or custom-styled lists with dynamic data binding and automatic multi-line wrapping using ListElement in Open PDF Generator."
+---
+
 # List Element
 
 The `ListElement` renders bulleted, numbered, or styled lists of items with support for dynamic data binding, multi-line row wrapping, custom spacing, and automatic page flow.

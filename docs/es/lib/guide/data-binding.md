@@ -1,3 +1,7 @@
+---
+description: "El data binding permite vincular datos dinámicos a las plantillas. — Open PDF Generator"
+---
+
 # Data Binding
 
 El data binding permite vincular datos dinámicos a las plantillas.
